@@ -1,0 +1,21 @@
+# --- Core API ---
+fastapi>=0.115
+uvicorn[standard]>=0.32
+pydantic>=2.9
+pydantic-settings>=2.5
+
+# --- Tokenización ---
+tiktoken>=0.8
+
+# --- Traducción gratuita (googletrans) ---
+# googletrans==4.0.0-rc1 fija httpx==0.13.3 y entra en conflicto con FastAPI.
+# Instálalo aparte para no romper la resolución:
+#   pip install --no-deps googletrans==4.0.0-rc1
+# (necesita además `h2` porque usa HTTP/2)
+h2>=4.0
+
+# --- Cliente HTTP / TestClient ---
+httpx>=0.27
+
+# --- Tests ---
+pytest>=8.3

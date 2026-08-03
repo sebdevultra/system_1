@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Dark */
+  --color-dark-bg: #08111f;
+  --color-dark-surface: #101c2e;
+  --color-dark-card: #16263d;
+  --color-dark-primary: #2563eb;
+  --color-dark-primary-hover: #3b82f6;
+  --color-dark-accent: #38bdf8;
+  --color-dark-success: #10b981;
+  --color-dark-warning: #f59e0b;
+  --color-dark-danger: #ef4444;
+  --color-dark-text: #f8fafc;
+  --color-dark-secondary: #94a3b8;
+
+  /* Light */
+  --color-light-bg: #f8fafc;
+  --color-light-surface: #ffffff;
+  --color-light-card: #eef4ff;
+  --color-light-primary: #2563eb;
+  --color-light-accent: #0ea5e9;
+  --color-light-text: #0f172a;
+  --color-light-secondary: #475569;
+}
+
+html {
+  color-scheme: light;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+body {
+  font-family:
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    "Helvetica Neue",
+    Arial,
+    sans-serif;
+}
+
+::selection {
+  background: #2563eb;
+  color: #fff;
+}
